@@ -13,6 +13,7 @@ Game Arrow keys Move Pac-Man one cell
 Game Esc Back to the menu
 Win / Game Over R Restart
 Win / Game Over M Main menu
+
 Rules
 Each dot is worth 10 points.
 Eat all the dots to win.
